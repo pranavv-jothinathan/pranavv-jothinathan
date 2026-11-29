@@ -43,7 +43,7 @@ The game features include networked multiplayer, turn-based card play, bluff/cha
 
 ## 🤝 Let's Connect
 
-💼[**_LinkedIn_**](https://www.linkedin.com/in/pranavv-jothinathan/) &nbsp;• &nbsp;🌐 **_Portfolio_** &nbsp;• &nbsp;✉️[**_Email_**](mailto:pranavvjofficial@gmail.com)
+💼[**_LinkedIn_**](https://www.linkedin.com/in/pranavv-jothinathan/) &nbsp;• &nbsp;🌐 [**_Portfolio_**](https://pranavvjothinathan.com/) &nbsp;• &nbsp;✉️[**_Email_**](mailto:pranavvjofficial@gmail.com)
 <!--
 **pranavv-jothinathan/pranavv-jothinathan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
